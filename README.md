@@ -104,7 +104,6 @@ Created visualizations showing:
 Maternal-Infant-Health-Analytics
 
 ├── data
-│   ├── clean_birth_data.csv
 │   ├── prenatal_birthweight.png
 │   ├── diabetes_birthweight.png
 │   └── smoking_birthweight.png
